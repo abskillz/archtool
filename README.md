@@ -22,8 +22,9 @@ The first time you use an ArchTool command, a window titled *Sign in to Prodigy 
 | Panel | Button | What it does |
 |---|---|---|
 | Views & Sheets | Room Views & Sheets | Cropped plan, ceiling plan, 4 interior elevations and a sheet per room |
-| Finishes | Wall Finishes / Skirting | Finish walls and skirting along room boundaries, broken at doors |
-| Finishes | Flooring | Tile floor per room with your tile size and grout joint; falls to floor drains at your slope %, flat where there is no drain |
+| Finishes | Wall Finishes / Skirting | Finish walls and skirting along room boundaries, broken at doors, starting on top of the ArchTool floor |
+| Finishes | Flooring | Layered tile floor per room (tile, adhesive, membrane, screed) on the structural slab; click drain points to get openings, drain covers and falls at your slope % |
+| Finishes | Update Drains | Move or add drains; redoes openings, falls and cover heights |
 | Annotation | Dimension Rooms | Room dimensions in plans; widths, openings and heights in elevations |
 | Annotation | Tag Plans / Ceilings / Elevations | Tags with leaders and no overlaps, including linked MEP models |
 | Ceilings | Ceiling Framing | Primary and furring channels, butterfly clips, wall angles and hangers (or grid tees and wires) as separate editable Structural Connection families, plus a quantities CSV |
