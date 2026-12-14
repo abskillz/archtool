@@ -5,8 +5,8 @@ Releases of the **ArchTool** add-in for Autodesk Revit 2023. This repository hol
 ## Install
 
 1. Close Revit 2023.
-2. Download `ArchTool-Revit2023.zip` from the [latest release](https://github.com/abskillz/archtool/releases/latest) and unzip it.
-3. Double-click `Install.bat`.
+2. Download `ArchTool-Setup.exe` from the [latest release](https://github.com/abskillz/archtool/releases/latest).
+3. Run it and click **Install**. (Or unzip `ArchTool-Revit2023.zip` and run `Install.bat`.)
 4. Start Revit 2023, click **Always Load**, and open the **ArchTool** tab.
 
 ## Update
@@ -23,6 +23,7 @@ The first time you use an ArchTool command, a window titled *Sign in to Prodigy 
 |---|---|---|
 | Views & Sheets | Room Views & Sheets | Cropped plan, ceiling plan, 4 interior elevations and a sheet per room |
 | Finishes | Wall Finishes / Skirting | Finish walls and skirting along room boundaries, broken at doors |
+| Finishes | Flooring | Tile floor per room with your tile size and grout joint; falls to floor drains at your slope %, flat where there is no drain |
 | Annotation | Dimension Rooms | Room dimensions in plans; widths, openings and heights in elevations |
 | Annotation | Tag Plans / Ceilings / Elevations | Tags with leaders and no overlaps, including linked MEP models |
 | Ceilings | Ceiling Framing | Primary and furring channels, butterfly clips, wall angles and hangers (or grid tees and wires) as separate editable Structural Connection families, plus a quantities CSV |
